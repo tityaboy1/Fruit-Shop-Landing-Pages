@@ -2,7 +2,9 @@
 
 A static fruit shop landing page built with HTML, CSS, and vanilla JavaScript.
 It features a fruit-themed hero, About and Services sections, and a Contact
-section.
+section. 
+
+Demo Link: https://fruit-shop-landing-pages.vercel.app/
 
 ## Features
 
